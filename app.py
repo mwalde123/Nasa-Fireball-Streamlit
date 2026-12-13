@@ -1,3 +1,4 @@
+# Run with: streamlit run app.py
 
 #[DEPLOY]
 # Link: https://github.com/mwalde123/Nasa-Fireball-Streamlit.git
