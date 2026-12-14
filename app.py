@@ -439,7 +439,7 @@ def main():
     st.title("Fireballs Over Earth")
     st.write("When, where, and how powerful were the brightest meteors that "
              "hit Earth's atmosphere? Use the menu on the left to explore NASA's "
-             "fireball records.")
+             "fireball records. Built for students, teachers, and amateur astronomers.")
 
     #[INPUT_CHECK]
     # try / except: hwen a data file is missing, a message is shown instead of a crash. 
